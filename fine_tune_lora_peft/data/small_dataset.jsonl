@@ -1,0 +1,5 @@
+{"prompt": "Explain why reproducibility is important in machine learning.", "completion": "Reproducibility ensures that experiments can be verified, compared, and trusted by other researchers and engineers."}
+{"prompt": "Define LoRA in simple terms.", "completion": "LoRA is a technique that fine-tunes large models by adding small trainable matrices instead of updating all model weights."}
+{"prompt": "Write a short explanation of what overfitting is.", "completion": "Overfitting happens when a model memorizes training data instead of learning general patterns."}
+{"prompt": "Explain what PEFT means.", "completion": "PEFT stands for Parameter-Efficient Fine-Tuning, allowing efficient adaptation of large models with minimal additional parameters."}
+{"prompt": "Give a short definition of mixed precision training.", "completion": "Mixed precision training uses different numeric formats such as FP16 and FP32 to speed up training and reduce memory usage."}

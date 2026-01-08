@@ -1,0 +1,23 @@
+bitsandbytes:
+  bnb_4bit_compute_dtype: float16
+  bnb_4bit_use_double_quant: true
+  load_in_4bit: true
+dataset_path: data/small_dataset.jsonl
+gradient_accumulation_steps: 4
+learning_rate: 2e-5
+lora:
+  alpha: 16
+  dropout: 0.05
+  r: 8
+  target_modules:
+  - q_proj
+  - v_proj
+max_grad_norm: 1.0
+max_length: 256
+model_name: Qwen/Qwen2.5-1.5B-Instruct
+output_dir: ./outputs/lora_run_01
+per_device_train_batch_size: 2
+seed: 42
+train_epochs: 3
+warmup_steps: 20
+weight_decay: 0.0
