@@ -1,0 +1,2 @@
+{"prompt": "Explain what LoRA fine-tuning is.", "reference": "LoRA fine-tuning is a parameter-efficient method that injects low-rank adapters into a frozen model."}
+{"prompt": "What is gradient accumulation?", "reference": "Gradient accumulation simulates larger batch sizes by accumulating gradients across multiple steps."}

@@ -1,0 +1,21 @@
+{
+  "dataset": "./data/eval_dataset.jsonl",
+  "num_samples": 2,
+  "metrics": {
+    "bleu": {
+      "baseline": 1.33,
+      "finetuned": 1.349,
+      "delta": 0.019
+    },
+    "rougeL": {
+      "baseline": 0.1202,
+      "finetuned": 0.1282,
+      "delta": 0.008
+    },
+    "bertscore_f1": {
+      "baseline": 0.8553,
+      "finetuned": 0.8557,
+      "delta": 0.0004
+    }
+  }
+}
