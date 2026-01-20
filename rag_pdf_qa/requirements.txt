@@ -1,0 +1,7 @@
+torch
+transformers
+sentence-transformers
+langchain
+langchain_community
+langchain_text_splitters
+tqdm

@@ -1,0 +1,18 @@
+# Paths
+pdf_dir: data/raw_pdfs
+vectorstore_dir: vectorstore/chroma
+
+# Chunking
+chunk_size: 400
+chunk_overlap: 80
+
+# Embeddings
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+# Retrieval
+top_k: 5
+
+# LLM
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+max_new_tokens: 256
+device: cuda
