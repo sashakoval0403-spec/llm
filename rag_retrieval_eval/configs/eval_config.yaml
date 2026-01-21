@@ -1,0 +1,14 @@
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+chunk_size: 400
+chunk_overlap: 80
+
+top_k: 5
+
+data:
+  documents_dir: data/documents
+  questions_path: data/questions.jsonl
+
+vectorstore_dir: vectorstore/chroma
+
+output_report: outputs/reports/retrieval_report.json

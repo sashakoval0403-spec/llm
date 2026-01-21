@@ -1,0 +1,19 @@
+The Transformer architecture was introduced to address limitations of recurrent and convolutional
+neural networks in sequence modeling tasks. Its core innovation is the self-attention mechanism,
+which allows each token to attend to all other tokens in the input sequence.
+
+A standard Transformer consists of stacked layers, each containing a multi-head self-attention
+block followed by a position-wise feedforward network. Residual connections and layer normalization
+are used to stabilize training.
+
+Self-attention computes pairwise interactions between tokens, enabling the model to capture both
+local and global dependencies. Positional encodings are added to token embeddings to preserve
+information about token order, which is otherwise lost in attention-based models.
+
+Transformers have become the dominant architecture in natural language processing and beyond.
+They are used in language modeling, machine translation, vision tasks, speech recognition,
+and multimodal systems.
+
+Large-scale Transformer models are typically trained using distributed training techniques,
+mixed precision, and optimized optimizers such as AdamW. Their scalability is a key factor
+behind recent advances in foundation models.

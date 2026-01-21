@@ -1,0 +1,5 @@
+{"question":"What is a Large Language Model?","ground_truth":["neural network","next token prediction","pretraining","fine-tuning"]}
+{"question":"Why are Transformers better than recurrent models for scaling?","ground_truth":["self-attention","parallel processing","scalability"]}
+{"question":"What problem does Retrieval-Augmented Generation solve?","ground_truth":["external knowledge","hallucination","retrieval"]}
+{"question":"What are the main components of a RAG pipeline?","ground_truth":["chunking","embeddings","vector database","retrieval"]}
+{"question":"Why is retrieval evaluation important in RAG systems?","ground_truth":["relevance","recall","faithfulness"]}

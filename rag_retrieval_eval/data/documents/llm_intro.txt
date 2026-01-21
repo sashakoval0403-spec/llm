@@ -1,0 +1,19 @@
+Large Language Models (LLMs) are neural networks trained to predict the next token in a sequence.
+Despite their simple training objective, modern LLMs demonstrate strong emergent abilities such
+as reasoning, summarization, code generation, and dialogue.
+
+Most modern LLMs are based on the Transformer architecture, which relies on self-attention
+mechanisms to model long-range dependencies in text. Unlike recurrent models, Transformers
+process tokens in parallel, enabling efficient scaling to billions of parameters.
+
+LLMs are typically pretrained on large-scale corpora consisting of web text, books, code,
+and scientific articles. This pretraining phase allows the model to learn general language
+patterns, world knowledge, and syntactic structures.
+
+After pretraining, models are often adapted to downstream tasks using fine-tuning techniques.
+Instruction fine-tuning and reinforcement learning from human feedback (RLHF) are commonly used
+to align models with human preferences and improve their usefulness in interactive settings.
+
+Despite their capabilities, LLMs do not have direct access to external knowledge sources at
+inference time unless explicitly augmented. As a result, they may produce hallucinated or
+outdated information, which motivates the use of Retrieval-Augmented Generation systems.
