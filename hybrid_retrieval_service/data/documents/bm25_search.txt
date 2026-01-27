@@ -1,0 +1,14 @@
+BM25 is a ranking algorithm widely used in traditional information retrieval systems. It is based on term frequency and
+ inverse document frequency, which measure how important a word is in a document relative to a collection of documents.
+
+BM25 works by scoring documents according to how well they match a query’s keywords. Words that appear frequently in a
+document but rarely in the overall corpus receive higher weights.
+
+Unlike neural retrieval methods, BM25 does not understand semantics. It cannot recognize synonyms or paraphrases unless
+the exact terms appear in the text. However, it is highly effective for precise keyword matching and structured queries.
+
+BM25 is computationally efficient and does not require GPUs or machine learning models. This makes it a reliable baseline
+and a strong component in hybrid search systems.
+
+In hybrid retrieval, BM25 often provides strong precision while embedding-based retrieval provides recall and semantic
+understanding. Combining both methods leads to more robust search performance.

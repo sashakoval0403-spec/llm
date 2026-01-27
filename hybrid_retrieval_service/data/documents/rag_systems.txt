@@ -1,0 +1,49 @@
+Retrieval-Augmented Generation (RAG) is an architecture that enhances language models by connecting them to external
+knowledge sources. Instead of relying purely on parameters stored inside a neural network, RAG systems fetch relevant
+information from a document collection at query time and use it to generate grounded answers.
+
+This approach addresses one of the biggest weaknesses of standalone large language models: hallucinations. Because
+traditional LLMs generate text based only on learned statistical patterns, they may produce confident but incorrect
+answers. By injecting retrieved context, a RAG system forces the model to base its output on real documents.
+
+A RAG pipeline typically consists of several stages: document ingestion, indexing, retrieval, and answer generation.
+During ingestion, raw documents such as PDFs, HTML pages, or internal knowledge base articles are split into smaller
+chunks. Each chunk is converted into a dense vector embedding using a sentence transformer or similar embedding model.
+These vectors are stored in a vector database like FAISS, Chroma, Milvus, or Weaviate.
+
+When a user submits a question, the system converts the query into the same embedding space. A nearest neighbor search
+retrieves the most semantically similar chunks. These retrieved passages are then inserted into a prompt template and
+passed to the language model as additional context.
+
+This method is often called “open-book generation” because the model effectively has access to reference materials while
+answering. It contrasts with “closed-book” generation, where the model relies only on its internal weights.
+
+RAG systems can be implemented using different retrieval strategies. Dense retrieval uses embeddings and vector
+similarity to capture semantic meaning. Sparse retrieval methods such as BM25 rely on keyword overlap and term frequency
+statistics. Hybrid retrieval combines both approaches to balance precision and recall.
+
+Another important concept in RAG design is chunking strategy. Documents are typically split into segments of 300 to 500
+tokens. If chunks are too small, important context may be lost. If they are too large, retrieval becomes less precise
+and the model’s context window may overflow.
+
+Metadata also plays a key role. Each chunk may store attributes like source file, section title, page number, or timestamp.
+This allows the system to filter or rerank results and to provide citations in generated answers.
+
+RAG is widely used in enterprise AI assistants, customer support bots, legal document analysis, and internal knowledge search
+tools. It enables organizations to build question-answering systems over proprietary data without retraining large foundation models.
+
+Evaluating a RAG system requires more than measuring answer fluency. Engineers must evaluate retrieval quality using
+metrics like recall@k (did we retrieve the right documents?), relevance@k (how many retrieved chunks are actually useful?),
+and faithfulness (does the final answer stick to the provided sources?).
+
+One challenge in RAG systems is context window limitation. Even modern LLMs can only process a limited number of tokens
+at once. If too many documents are retrieved, important information may be truncated. Techniques such as reranking,
+summarization, and context compression help mitigate this issue.
+
+Latency is another practical consideration. Retrieval, reranking, and generation all add time to the response.
+Production systems often use caching strategies, approximate nearest neighbor search, and optimized indexing to
+keep response times low.
+
+Finally, RAG does not eliminate hallucinations entirely, but it significantly reduces them when retrieval is
+accurate and the model is prompted correctly. Careful prompt engineering, document preprocessing, and evaluation
+pipelines are essential for building reliable retrieval-augmented systems.

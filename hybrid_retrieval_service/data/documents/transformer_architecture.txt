@@ -1,0 +1,19 @@
+The Transformer architecture was introduced in the paper “Attention Is All You Need” and fundamentally changed the field
+of natural language processing. Instead of relying on recurrence or convolution, Transformers use attention mechanisms
+to model relationships between tokens in a sequence.
+
+The core building block of a Transformer is the self-attention layer. In this layer, every token attends to every other
+token, producing a weighted representation of the sequence. This allows the model to capture both local and global
+dependencies regardless of distance.
+
+Each Transformer layer consists of a multi-head self-attention block followed by a feed-forward neural network. Residual
+connections and layer normalization stabilize training and enable very deep architectures.
+
+Multi-head attention allows the model to learn different types of relationships simultaneously. For example, one
+attention head might focus on syntactic structure while another captures semantic similarity.
+
+Transformers scale effectively with data and compute. As model size increases, performance often improves in a predictable
+manner, a phenomenon described by scaling laws. This scalability is one reason why Transformers became the foundation for modern LLMs.
+
+However, attention has quadratic complexity with respect to sequence length, which makes long-context processing expensive.
+Research into efficient attention mechanisms and sparse attention aims to address this challenge.

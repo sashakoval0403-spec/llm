@@ -1,0 +1,20 @@
+Large Language Models (LLMs) are neural networks trained on massive amounts of text data to understand and generate
+human-like language. They are typically based on the Transformer architecture, which relies on a mechanism called
+self-attention. Unlike earlier sequence models such as RNNs or LSTMs, Transformers process all tokens in parallel,
+allowing them to scale efficiently and capture long-range dependencies in text.
+
+An LLM learns by predicting the next token in a sequence. During training, the model adjusts its internal parameters to
+minimize the difference between its predictions and the actual text. This objective, called language modeling, allows
+the system to learn grammar, facts about the world, reasoning patterns, and even stylistic nuances.
+
+Modern LLMs go beyond simple text completion. Instruction tuning and reinforcement learning from human feedback (RLHF)
+help align model behavior with user intent. These methods teach the model to follow instructions, refuse unsafe requests,
+and produce more helpful responses.
+
+One key limitation of LLMs is that they do not have real-time knowledge unless connected to external systems. Their
+training data is static, and they may produce outdated or incorrect information. This is one of the motivations behind
+Retrieval-Augmented Generation (RAG), which supplements model knowledge with retrieved documents.
+
+Another important concept is context window size. LLMs can only process a limited number of tokens at once. When
+conversations or documents exceed this limit, important context may be lost. Techniques such as chunking, summarization,
+or memory systems are often used to mitigate this constraint.

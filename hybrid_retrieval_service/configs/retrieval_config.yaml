@@ -1,0 +1,15 @@
+data_dir: "data/documents"
+
+bm25_index_dir: "indexes/bm25"
+faiss_index_dir: "indexes/faiss"
+
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+chunk_size: 400
+chunk_overlap: 50
+
+top_k: 5
+
+hybrid:
+  mode: "fusion"   # "bm25" | "semantic" | "fusion"
+  alpha: 0.5       # weight for semantic score in fusion

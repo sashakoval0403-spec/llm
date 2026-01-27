@@ -1,0 +1,15 @@
+Vector search is a technique for finding semantically similar items using dense vector representations. Instead of
+matching keywords, vector search compares numerical embeddings that capture meaning.
+
+Embeddings are produced by neural networks trained to map text into high-dimensional vector spaces. Sentences with
+similar meanings are located close to each other in this space. This makes vector search especially powerful for
+paraphrased or conceptually related queries.
+
+FAISS (Facebook AI Similarity Search) is a library designed for efficient similarity search over large collections of
+vectors. It supports various indexing strategies that trade off between search speed and accuracy.
+
+A typical vector search workflow includes generating embeddings, storing them in an index, and querying the index with
+new embeddings. Results are ranked based on similarity metrics such as cosine similarity or inner product.
+
+While vector search excels at capturing meaning, it may miss exact keyword matches or rare terms. For this reason, many
+production systems combine vector search with traditional lexical search in a hybrid retrieval setup.
