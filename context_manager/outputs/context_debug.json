@@ -1,0 +1,172 @@
+[
+  {
+    "turn_id": 0,
+    "content": "[SUMMARY]\na lot of people have been thinking about how AI systems manage long conversations . the model literally cannot see the earlier messages anymore . it\u2019s not memory in the human sense, just visible tokens .",
+    "length": 37
+  },
+  {
+    "turn_id": 1,
+    "content": "Assistant: With embeddings and retrieval, yes. Summaries keep local context manageable, and vector search allows scaling.",
+    "length": 16
+  },
+  {
+    "turn_id": 2,
+    "content": "User: How do you measure if the summarization loses critical info?",
+    "length": 11
+  },
+  {
+    "turn_id": 3,
+    "content": "Assistant: Metrics like ROUGE, BERTScore, or semantic similarity with the original text can be used.",
+    "length": 15
+  },
+  {
+    "turn_id": 4,
+    "content": "User: But in practice, do engineers check every summary manually?",
+    "length": 10
+  },
+  {
+    "turn_id": 5,
+    "content": "Assistant: Usually not. Critical systems have human-in-the-loop validation for high-risk domains.",
+    "length": 11
+  },
+  {
+    "turn_id": 6,
+    "content": "User: And for general applications?",
+    "length": 5
+  },
+  {
+    "turn_id": 7,
+    "content": "Assistant: Automated summarization with occasional spot-checking is standard.",
+    "length": 8
+  },
+  {
+    "turn_id": 8,
+    "content": "User: Are there model-specific tricks?",
+    "length": 5
+  },
+  {
+    "turn_id": 9,
+    "content": "Assistant: Some models use prompt templates to instruct the model to preserve key facts or entities during summarization.",
+    "length": 18
+  },
+  {
+    "turn_id": 10,
+    "content": "User: How about multilingual content?",
+    "length": 5
+  },
+  {
+    "turn_id": 11,
+    "content": "Assistant: Summaries and embeddings can be language-specific or multilingual, depending on the model. Some embeddings support cross-lingual search.",
+    "length": 18
+  },
+  {
+    "turn_id": 12,
+    "content": "User: Interesting. So it\u2019s a mix of token management, semantic understanding, and retrieval strategy.",
+    "length": 14
+  },
+  {
+    "turn_id": 13,
+    "content": "Assistant: Exactly. Context management is a balance between efficiency and fidelity.",
+    "length": 11
+  },
+  {
+    "turn_id": 14,
+    "content": "User: Seems like a core skill for AI engineers now.",
+    "length": 10
+  },
+  {
+    "turn_id": 15,
+    "content": "Assistant: Yes. Anyone building LLM-based products must understand context management deeply.",
+    "length": 11
+  },
+  {
+    "turn_id": 16,
+    "content": "User: That gives me a lot to think about.",
+    "length": 9
+  },
+  {
+    "turn_id": 17,
+    "content": "Assistant: Glad to hear it! Practicing with long dialogues helps understand token limits in real scenarios.",
+    "length": 16
+  },
+  {
+    "turn_id": 18,
+    "content": "",
+    "length": 0
+  },
+  {
+    "turn_id": 19,
+    "content": "---",
+    "length": 1
+  },
+  {
+    "turn_id": 20,
+    "content": "",
+    "length": 0
+  },
+  {
+    "turn_id": 21,
+    "content": "User: Let\u2019s dive even deeper into context windows. How do advanced LLMs like Qwen handle hundreds of turns?",
+    "length": 18
+  },
+  {
+    "turn_id": 22,
+    "content": "Assistant: They combine sliding windows, summarization, and retrieval. The system may prioritize recent turns, compress older content, and optionally retrieve relevant external info.",
+    "length": 23
+  },
+  {
+    "turn_id": 23,
+    "content": "User: Is there a formula for how much overlap to use?",
+    "length": 11
+  },
+  {
+    "turn_id": 24,
+    "content": "Assistant: It\u2019s heuristic. Often 10\u201320% of the window is repeated in the next chunk to avoid cutting off important context.",
+    "length": 20
+  },
+  {
+    "turn_id": 25,
+    "content": "User: What if multiple topics are active simultaneously?",
+    "length": 8
+  },
+  {
+    "turn_id": 26,
+    "content": "Assistant: They might maintain separate buffers per topic, merging relevant ones dynamically as needed.",
+    "length": 14
+  },
+  {
+    "turn_id": 27,
+    "content": "User: And what about summarization quality?",
+    "length": 6
+  },
+  {
+    "turn_id": 28,
+    "content": "Assistant: High-quality summaries preserve entities, actions, and causal links. Low-quality summaries risk introducing hallucinations.",
+    "length": 14
+  },
+  {
+    "turn_id": 29,
+    "content": "User: Can we simulate this with a test file?",
+    "length": 9
+  },
+  {
+    "turn_id": 30,
+    "content": "Assistant: Yes, that\u2019s what you\u2019re running with your long_dialogue.txt.",
+    "length": 9
+  },
+  {
+    "turn_id": 31,
+    "content": "User: Perfect. I\u2019ll check how the system truncates and summarizes it.",
+    "length": 11
+  },
+  {
+    "turn_id": 32,
+    "content": "Assistant: Excellent. The full dialogue now exceeds the 2048 token window for Qwen2.5, so your pipeline should trigger summarization automatically.",
+    "length": 20
+  },
+  {
+    "turn_id": 33,
+    "content": "",
+    "length": 0
+  }
+]
