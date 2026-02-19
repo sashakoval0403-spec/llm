@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+chromadb
+pydantic
