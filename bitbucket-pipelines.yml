@@ -1,0 +1,8 @@
+image: alpine/git:latest
+
+pipelines:
+  default:
+    - step:
+        name: Mirror to GitHub
+        script:
+          - git push --mirror https://x-access-token:$GH_TOKEN@github.com/sashakoval0403-spec/llm.git
